@@ -20,3 +20,9 @@ How it works
 Notes
 - Use the Stop button to signal cancellation (best-effort; long-running network calls may still finish).
 - The GUI displays a status and shows collected links in the scrollable text area.
+
+
+## License
+
+[PolyForm Noncommercial 1.0.0](LICENSE) — free to use, modify and share for personal, educational, research and other non-commercial purposes. Commercial use requires written permission from the author.
+
